@@ -1,5 +1,9 @@
 # File System Agent
 
+Agents are great at reading and navigating files.
+
+Giving the agent a bash tool so it can work with bash tools like grep, wc, ls, awk, sort, uniq, and more.
+
 ## What we'll build
 
 A file system agent for analyzing call transcripts. This could be extended to:
